@@ -1,0 +1,26 @@
+RAG (Retrival Augumented Generation)
+
+
+What is RAG?
+->RAG(Retrival Augumented Generation) is a technique that retrives the relevant information from the 
+external resource and used to generate information accurate,context based by using LLM.
+
+interview imp
+why rag not sql?
+SQL is used to retrieve structured data from databases, such as tables, numbers, and records.
+
+RAG is used to retrieve relevant information from unstructured data like PDFs and documents,
+then uses an LLM to generate contextual answers.
+
+what is llm?
+LLM (Large Language Model) is an AI model trained on large amounts of text data to understand and generate human-like language.
+Examples: ChatGPT, Google Gemini, and Llama.
+
+it is a pretrained foundation model it generate the text word by word at a time
+A Pre-trained Foundation Model is a large AI model already
+trained on massive amounts of data to understand and perform different tasks.
+
+Where it is used? 
+Chatbots
+Chatbots + AI Agents
+Chatbots + MCP(Model context protocol)

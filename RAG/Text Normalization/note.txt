@@ -1,0 +1,32 @@
+RAG (Retrival Augumented Generation)
+
+"Welcome <h1>RAG Architecture</h1> to <b>AI</b>"
+
+"RAG is useful. 
+AI is growing. RAG is useful."
+
+
+😊😂😁👍🙌👌
+What is RAG?
+RAG(Retrival Augumented      Generation) is a technique that retrives the relevant information from the 
+external resource and used to generate information accurate,context based by using LLM.
+
+interview imp
+why rag not sql?
+
+
+what is llm?
+it is a pretrained foundation model it generate the text word by word at a time
+<!head>
+Where it is used? 
+<Chatbots!>
+Chatbots + AI Agents<\br>
+Chatbots + MCP(Model context protocol)
+
+https://huggingface.co/
+wikipedia.org
+www.web.com
+https://chat.qspiders.com/student-dashboard
+https://example.in!! info@test.org."
+
+AI is growing. RAG is useful."
